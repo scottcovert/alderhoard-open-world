@@ -296,6 +296,23 @@ Three things worth knowing before anyone picks it up:
   survivable; writing on a wall is almost free and could be tried first in one
   room as a test.
 
+**2026-11-18: the cameos are built.** Scott has broken the wall on purpose in small ways: a guy scurrying behind a tree, a guy flailing in the far paddock, and the guy on a Notice Board poster. Scott asked how it could go "meta and meta-meta". This is the ladder offered, and nothing on it is built yet:
+
+- **Meta: the world notices the guy.**
+  - Villagers gossip about him ("he's been testing that fence since Tuesday").
+  - A WANTED poster of him appears.
+  - The thin rooms get a sign: "the builder says Tuesday".
+- **Meta-meta: the game knows how it was made and how you got here.**
+  - The Notice Board shows the ad the player clicked (the `?hi=` / `a=` in the URL), with "you saw this, didn't you?".
+  - The 105-year-old man from the ads wanders the valley.
+  - A grumpy villager posts the real patch notes.
+  - The guy gets better at hiding each visit, and the fifth time he is wearing a bush.
+- **Meta-meta-meta: the game knows you know.**
+  - Seen through a cabinet screen in the valley, the guy is carrying a poster of himself.
+  - Real time away is noticed ("you were gone six days; he moved").
+  - Once only, a villager explains the joke badly.
+- **Same day, Scott's synthesis plus Juniper Dev:** the cameos are fifth-wall breaks (the maker in his world). A sixth-wall cast that acts in several cabinets, and browser-safe hijacks, are in research/FOURTH-WALL-2026-11-18.md.
+
 ## 8. If you build something
 
 Open an issue on the repo and show us. If you make your own valley out of this,
